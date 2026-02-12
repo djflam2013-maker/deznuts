@@ -1,33 +1,60 @@
 <!DOCTYPE html>
-<html lang="en-US">
-  <head>
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <meta name="keywords" content="front-end web developer, unblocked, games, google sites, unblocked games mom, ublocked, code, coding, programmer, development, javascript, jquery, bootstrap, sass, less, git" />
-    <meta property="og:title" content="Welcome to 3kh0 lite, a lightweight, fast, and clean game site." />
-    <meta property="og:site_name" content="3kh0.github.io" />
-    <meta property="og:description" content="Welcome to 3kh0 lite, a lightweight, fast, and clean game site." />
-    <meta name="description" content="Welcome to 3kh0 lite, a lightweight, fast, and clean game site." />
-    <meta name="author" content="3kh0" />
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>3kh0 lite</title>
-  </head>
-  <body style="background-color: #121212; color: #ffffff; font-family: sans-serif; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh;">
-    <h1 style="font-size: 3em; text-align: center;">
-      3kh0 lite
-    </h1>
-    <span id="subtitle" style="font-size: 1.5em;">...</span>
-    <p style="text-align: center; max-width: 600px; margin: 20px auto;">
-      Welcome to 3kh0 lite, a lightweight, lightning fast, and simple game site.<br />
-      <a href="/projects.html" style="text-decoration: none;"><button style="cursor: pointer; background-color: #22c55e; border: none; color: white; padding: 15px 32px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; border-radius: 20px; margin-top: 20px;">Start playing!</button></a><br />
-      <br />
-      <a href="/misc.html" style="text-decoration: none;"><button style="cursor: pointer; background-color: #b625cc; border: none; color: white; padding: 15px 32px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; border-radius: 20px; margin-top: 5px;">Tools and settings</button></a>
-    </p>
-    <p style="text-align: center; max-width: 600px; margin: 20px auto;">
-        &copy; 3kh0, 2024. All rights reserved. You are welcome to use and/or duplicate material from the <a href="https://github.com/3kh0/3kh0-lite" style="color: #22c55e;">GitHub repository</a> with proper credit to 3kh0.<br /><br />
-        Contact Echo at <a href="mailto:echo-the-coder@tuta.io" style="color: #22c55e;">echo-the-coder@tuta.io</a>.
-    </p>
-    <script src="/js/main.js"></script>
-    <script src="/js/subtitle.js"></script>
-  </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chemistry Lab Report - Period 4</title>
+    <style>
+        /* This makes the page look like a boring school assignment */
+        body { font-family: "Times New Roman", serif; background-color: #f0f0f0; color: #333; line-height: 1.6; padding: 40px; }
+        .lab-container { max-width: 800px; margin: auto; background: white; padding: 40px; border: 1px solid #ccc; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); }
+        h1 { text-align: center; text-decoration: underline; }
+        .hidden-content { display: none; } /* Games stay hidden here */
+        #gate { text-align: center; margin-top: 20px; }
+        input { padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        button { padding: 10px 20px; background: #4CAF50; color: white; border: none; cursor: pointer; border-radius: 4px; }
+        .game-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 30px; }
+        .game-card { background: #eee; padding: 20px; border-radius: 8px; text-align: center; text-decoration: none; color: black; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div id="main-page" class="lab-container">
+    <h1>Experiment 7: Molecular Dissociation</h1>
+    <p><strong>Date:</strong> February 11, 2026</p>
+    <p><strong>Abstract:</strong> This experiment investigates the rate of dissociation in aqueous solutions when subjected to varying thermal gradients. The data collected suggests a linear correlation between temperature and kinetic energy...</p>
+    
+    <div id="gate">
+        <p>Enter Student ID to access database:</p>
+        <input type="password" id="passInput" placeholder="ID Number">
+        <button onclick="checkPass()">Access Data</button>
+    </div>
+</div>
+
+<div id="secret-zone" class="hidden-content lab-container">
+    <h1>Database Accessed</h1>
+    <p>Welcome back, Admin. Select a simulation to begin.</p>
+    <div class="game-grid">
+        <a href="https://games.3kh0.net/projects/slope/index.html" class="game-card">Simulation Alpha</a>
+        <a href="https://games.3kh0.net/projects/cookie-clicker/index.html" class="game-card">Simulation Beta</a>
+        <a href="https://games.3kh0.net/projects/minecraft-classic/index.html" class="game-card">Simulation Gamma</a>
+    </div>
+    <br>
+    <button onclick="location.reload()">Lock Database</button>
+</div>
+
+<script>
+    function checkPass() {
+        const pass = document.getElementById('passInput').value;
+        // CHANGE YOUR PASSWORD HERE
+        if (pass === "helloworld") {
+            document.getElementById('main-page').style.display = 'none';
+            document.getElementById('secret-zone').style.display = 'block';
+            document.body.style.backgroundColor = "#111"; // Changes to "dark mode" when unlocked
+        } else {
+            alert("Incorrect Student ID. Access Denied.");
+        }
+    }
+</script>
+
+</body>
 </html>
